@@ -22,6 +22,6 @@ Live: https://sujal-shaw1.github.io/communitypilot/
 
 - LinkedIn: https://www.linkedin.com/in/sujalshaw01/
 - X: https://x.com/SujalShaw_01
-- Website: [https://craftyedgesolutions.in](https://sujal-shaw1.github.io/)
+- Website: [https://sujal-shaw1.github.io/](https://sujal-shaw1.github.io/)
 
 Contact me via [LinkedIn](https://www.linkedin.com/in/sujalshaw01/).
