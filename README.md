@@ -1,16 +1,27 @@
-## Hi there 👋
+# Sujal Shaw
 
-<!--
-**sujal-shaw1/sujal-shaw1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AWS Community Builder (Serverless) for 2 years and Founder of [CraftyEdge Solutions](https://craftyedgesolutions.in). I build AI, cloud, and developer communities.
 
-Here are some ideas to get you started:
+- Organizer, AWS User Group Kolkata
+- 63 events organized
+- Based in Bengaluru / Kolkata, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+AWS Serverless · Amazon Bedrock · Python · JavaScript · React
+
+## Featured Project
+
+### [CommunityPilot](https://github.com/sujal-shaw1/communitypilot)
+
+AI-powered event content generator built with AWS Bedrock and Amazon Nova.
+
+Live: https://sujal-shaw1.github.io/communitypilot/
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/sujalshaw01/
+- X: https://x.com/SujalShaw_01
+- Website: https://craftyedgesolutions.in
+
+Contact me via [LinkedIn](https://www.linkedin.com/in/sujalshaw01/).
