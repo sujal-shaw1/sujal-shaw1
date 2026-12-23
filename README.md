@@ -2,8 +2,8 @@
 
 AWS Community Builder (Serverless) for 2 years and Founder of [CraftyEdge Solutions](https://craftyedgesolutions.in). I build AI, cloud, and developer communities.
 
-- Organizer, AWS User Group Kolkata
-- 63 events organized
+- Event Organizer, AWS User Group Kolkata
+- 63+ events organized
 - Based in Bengaluru / Kolkata, India
 
 ## Tech Stack
